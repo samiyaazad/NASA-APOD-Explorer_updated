@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>NASA APOD Explorer</title>
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <div class="stars"></div>
+
+        <h1>🌌🪐NASA APOD Explorer💫☄️</h1>
+
+        <div class="controls">
+            <input type="date" id="datePicker">
+            <button id="loadBtn">Load</button>
+            <button id="todayBtn">Today</button>
+            <button id="randomBtn">Random</button>
+        </div>
+
+        <div id="loader" class="hidden"></div>
+        <span id="status"></span>
+        
+        <div id="mediaContainer"></div>
+
+        <div class="info">
+            <h2 id="title"></h2>
+            <p id="date"></p>
+            <p id="explanation"></p>
+        </div>
+
+        <footer>
+            <p>Built using NASA APOD API 🚀</p>
+        </footer>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
